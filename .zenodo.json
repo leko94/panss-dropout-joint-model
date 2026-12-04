@@ -1,0 +1,12 @@
+{
+  "title": "Code for: Dynamic prediction of dropout from non-linear PANSS trajectories in schizophrenia trials",
+  "upload_type": "software",
+  "description": "R and Python code for a joint model of the non-linear PANSS trajectory and dropout in schizophrenia trials: exact interval-censored maximum likelihood, JM, JMbayes2 and INLAjoint fits, dynamic prediction, external validation, placebo analysis and a Shiny dynamic-prediction application. No trial data are included.",
+  "creators": [
+    {"name": "Ngcobo, Nkululeko", "affiliation": "Nelson Mandela University"},
+    {"name": "van Niekerk, Janet", "affiliation": "University of Pretoria"},
+    {"name": "Reddy, Tarylee", "affiliation": "South African Medical Research Council"}
+  ],
+  "license": "MIT",
+  "keywords": ["joint model", "dynamic prediction", "interval censoring", "PANSS", "schizophrenia", "Shiny"]
+}

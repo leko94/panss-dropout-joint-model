@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Code for: Dynamic prediction of dropout from non-linear PANSS trajectories in schizophrenia trials"
+version: 1.0.0
+date-released: 2026-12-04
+license: MIT
+authors:
+  - family-names: Ngcobo
+    given-names: Nkululeko
+    affiliation: Department of Statistics, Nelson Mandela University
+  - family-names: van Niekerk
+    given-names: Janet
+    affiliation: Department of Statistics, University of Pretoria
+  - family-names: Reddy
+    given-names: Tarylee
+    affiliation: Biostatistics Research Unit, South African Medical Research Council

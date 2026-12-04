@@ -1,0 +1,16 @@
+# never commit trial data, fitted models or predictions
+*.sav
+*.csv
+*.xlsx
+*.rds
+*.RData
+*.rda
+fits/
+preds/
+logs/
+status/
+tables/
+figures/
+screenshots/
+app_bundle.rds
+examples/
