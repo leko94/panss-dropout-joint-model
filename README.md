@@ -16,8 +16,9 @@ the SAMRC. The fitted model object used by the application contains trial data a
 | `analysis/` | The full analysis pipeline. Put `panss_long.csv` and `panss_patient.csv` in the folder that contains `analysis/`, edit `CONFIG.R`, then run `RUN_REFIT_V3.bat` (Windows) or `Rscript RUN_ALL.R`. Modules in `scripts/` run as separate R processes: `m01` mixed models, `m02` JM, `m03` JMbayes2, `m04` INLAjoint, `m05` lcmm, `m06` Cox comparators, `m07` exact interval-censored maximum likelihood, `m09` validation, tables and figures, `m10` placebo analysis, `m11` example patients and the application bundle. |
 | `analysis/scripts/exactml_core.R` | Exact interval-censored likelihood (adaptive Gauss–Hermite over four random effects, Gauss–Legendre within baseline pieces) and the dynamic-prediction integral. |
 | `analysis/scripts/m02_JM.R` | Includes the comparison of `JM::survfitJM` with direct integration (Supplementary Table S1). |
+| `paper_sensitivity/review_round3.R` | Analyses added at the pre-submission review (v1.1.0): flexible calibration curves, Holm-adjusted comparisons with the landmark Cox model, arm-specific trajectory shapes (likelihood ratio tests), JMbayes2 performance by validation set (Marder active arms as the primary set), Brier scores and full recalibration. Usage: `Rscript review_round3.R <refit_v3 folder> <SPSS file> <output folder>`. |
 | `paper_sensitivity/sensitivity_marder.R` | Analyses added after review: Marder validation by pooled trial and by arm (Supplementary Table S2), and the early-response definitions. |
-| `app/` | The Shiny dynamic-prediction application (`app.R`, `app_functions.R`) and `SNAP_APP.R`, which starts it and saves screenshots. It needs `app_bundle.rds`, created by module `m11` from the fitted JMbayes2 model. |
+| `app/` | The Shiny dynamic-prediction application (`app.R`, `app_functions.R`; from v1.1.0 it gives no prediction for placebo patients) and `SNAP_APP.R`, which starts it and saves screenshots. It needs `app_bundle.rds`, created by module `m11` from the fitted JMbayes2 model. |
 
 ## Requirements
 

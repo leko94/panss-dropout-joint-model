@@ -67,10 +67,18 @@ dp_validate_patient <- function(d) {
 ## Warnings for treatments the training trial (PEUSKENS: risperidone 1, 4, 8, 12,
 ## 16 mg and haloperidol 10 mg; no placebo) did not cover. Returns a character
 ## vector of notes (one per rule that applies) or NULL.
+## Placebo (dose 0, not haloperidol) lies outside the development data AND the fitted dose effect
+## points the wrong way for it (placebo gets the LOWEST risk although placebo patients left most
+## often), so the application gives no prediction for it at all.
+dp_is_placebo <- function(Hal, Dose) isTRUE(Hal[1] == 0 && Dose[1] == 0)
+DP_PLACEBO_MSG <- paste("No prediction for placebo. The model was developed in a trial without a placebo arm,",
+  "and its dose effect gives placebo (dose 0) the lowest predicted risk, whereas in the external trial with a",
+  "placebo arm 67% of placebo patients left before week 8 against a mean prediction of 24%. A prediction for a",
+  "placebo patient would be wrong in direction, not merely too low.")
 dp_extrapolation_note <- function(Hal, Dose, ref_dose = NULL) {
   Hal <- Hal[1]; Dose <- Dose[1]; out <- character(0)
   if (Dose == 0 && Hal == 0)
-    out <- c(out, "Placebo: the model was trained without a placebo arm. In external validation (MARDER), dropout of placebo patients was under-predicted (67% observed). Treat this prediction as a lower bound.")
+    out <- c(out, DP_PLACEBO_MSG)
   if (Hal == 1 && abs(Dose - 10) > 1e-6)
     out <- c(out, "Haloperidol was trained at 10 mg only; other doses are extrapolated.")
   if (Hal == 0 && Dose > 0 && (Dose < 1 || Dose > 16))

@@ -131,6 +131,7 @@ server <- function(input, output, session) {
   ## ---- the settings: rows used, last time, grid ---------------------------
   setup <- reactive({
     p <- patient(); validate(need(is.null(p$error), p$error))
+    validate(need(!dp_is_placebo(p$data$Hal, p$data$Dose), "No prediction for placebo patients (see the note above)."))
     b <- bundle(); validate(need(!is.null(b), "No fitted model is loaded."))
     obs <- input$obs; validate(need(!is.null(obs), "Choose the number of observations."))
     M <- M_d(); validate(need(is.numeric(M) && !is.na(M) && M >= 20 && M <= 5000, "Monte Carlo samples must be a number between 20 and 5000."))
@@ -244,7 +245,7 @@ server <- function(input, output, session) {
     tagList(div(class = "dp-note", tags$ul(
       tags$li("PEUSKENS is apparent performance (the training trial)."),
       tags$li("MARDER and REMVIG are external validation."),
-      tags$li("MARDER is under-predicted (calibration-in-the-large about 0.8) because the training trial had no placebo arm.")),
+      tags$li("MARDER is under-predicted (calibration-in-the-large about 0.8), partly because the training trial had no placebo arm. The application gives no prediction for placebo patients.")),
       "AUC: discrimination between patients who drop out by week 8 and those who do not (0.5 = chance). ",
       "CITL: calibration-in-the-large (0 = right on average). Cal_slope: calibration slope (1 = right spread). IPA: index of prediction accuracy (higher is better)."))
   })
