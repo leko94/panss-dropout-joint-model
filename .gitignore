@@ -14,3 +14,7 @@ figures/
 screenshots/
 app_bundle.rds
 examples/
+
+# aggregate parameter estimates (no patient data) are published
+!results/*.csv
+!split_reanalysis/results/*.csv

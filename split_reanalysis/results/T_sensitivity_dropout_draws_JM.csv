@@ -1,0 +1,5 @@
+"Quantity","pooled","low","high","min","max","sd_between","within_se","frac_missing_info"
+"HR per 10 points of current PANSS",1.28,1.192,1.3745,1.2708,1.29,0.0036,0.0361,0.0103
+"HR per 1 point/week of current slope",1.1558,1.0947,1.2204,1.1444,1.1738,0.0079,0.0265,0.0862
+"HR haloperidol",1.2215,0.8323,1.7928,1.1854,1.251,0.0132,0.1953,0.0048
+"HR per mg dose",1.0194,0.9897,1.05,1.0181,1.0211,0.0008,0.0151,0.0029

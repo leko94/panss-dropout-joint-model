@@ -1,0 +1,6 @@
+"Landmark","n","events","observed_risk","CI_width_OE","OE_within_0.2","CI_width_slope","slope_within_0.3","CI_width_C","C_within_0.1","CI_width_C_exact_Newcombe","events_at_least_100"
+0,681,190,0.279,0.242,FALSE,1.2,FALSE,0.097,TRUE,0.097,TRUE
+1,669,178,0.266,0.252,FALSE,0.718,FALSE,0.099,TRUE,0.1,TRUE
+2,628,137,0.218,0.297,FALSE,0.806,FALSE,0.109,FALSE,0.111,TRUE
+4,582,91,0.156,0.38,FALSE,0.825,FALSE,0.126,FALSE,0.132,FALSE
+6,536,45,0.084,0.567,FALSE,1.108,FALSE,0.174,FALSE,0.181,FALSE

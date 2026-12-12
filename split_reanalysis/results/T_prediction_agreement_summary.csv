@@ -1,0 +1,7 @@
+"Comparison","mean_abs_diff","max_abs_diff","mean_diff","n"
+"Exact ML: 7 vs 5 nodes per dimension",0.00000405,0.000038,-0.00000181,40
+"Exact ML: importance sampling (40,000 draws) vs direct",0.00063,0.00178,0.0000175,40
+"JM: survfitJM (simulate = TRUE, M = 500) vs direct",0.0259,0.263,-0.0242,40
+"JM: survfitJM (simulate = FALSE, at the EB estimate) vs direct",0.0439,0.227,-0.0439,40
+"INLAjoint: predict() vs direct at posterior means",0.00917,0.017,0.00891,40
+"JMbayes2: predict() vs direct at posterior means",0.00534,0.0237,0.00519,40

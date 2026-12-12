@@ -1,0 +1,4 @@
+"Test","df","LR","p"
+"arm x spline (common shape across the 6 arms)",15,20.24,0.163
+"dose x spline",3,9.14,0.0275
+"haloperidol x spline",3,1.2,0.754

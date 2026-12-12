@@ -8,6 +8,12 @@ Ngcobo, Janet van Niekerk and Tarylee Reddy.
 (SAMRC) under a data-access agreement and cannot be shared. Requests for access should be directed to
 the SAMRC. The fitted model object used by the application contains trial data and is not included.
 
+## Version 2.0.0: split-sample re-analysis
+
+The folder `split_reanalysis/` holds the code for the re-analysis of the Peuskens trial alone, with
+development and validation halves. See `split_reanalysis/README.md`. The folders below are the
+earlier analysis (versions 1.0.0 and 1.1.0) and are unchanged.
+
 ## Contents
 
 | Folder | What it does |

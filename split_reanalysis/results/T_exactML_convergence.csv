@@ -1,0 +1,12 @@
+"Quantity","Value"
+"logLik, 5 nodes/dim (reported)",-14772.2719
+"logLik, 3 nodes/dim at the same estimate",-14772.2619
+"logLik, 7 nodes/dim at the same estimate",-14772.2729
+"max |gradient| (5 nodes)",0.000143
+"smallest eigenvalue of the observed information",0.27
+"condition number of the information",5487000
+"largest |estimate(k=5) - estimate(k=3)| / SE",0.047
+"parameters",26
+"patients",681
+"AIC",29596.54
+"BIC",29714.16
