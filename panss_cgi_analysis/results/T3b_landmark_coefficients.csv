@@ -1,0 +1,56 @@
+"landmark","model","term","estimate","se","p"
+0,"L1","(Intercept)",-1.0233,0.3114,0.00102
+0,"L1","PANSS",0.0008,0.0034,0.818
+0,"L2","(Intercept)",-1.0233,0.3114,0.00102
+0,"L2","PANSS",0.0008,0.0034,0.818
+0,"L3","(Intercept)",-0.8963,0.3394,0.00827
+0,"L3","PANSS",0.0029,0.0041,0.482
+0,"L3","CGI",-0.0654,0.0704,0.352
+1,"L1","(Intercept)",-1.8643,0.2647,1.87e-12
+1,"L1","PANSS",0.0101,0.003,0.000819
+1,"L2","(Intercept)",-1.3267,0.2775,0.00000175
+1,"L2","PANSS",0.0018,0.0036,0.608
+1,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.0498,0.2294,0.828
+1,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.6747,0.1283,0.000000146
+1,"L3","(Intercept)",-1.2507,0.3418,0.000253
+1,"L3","PANSS",0.0069,0.0045,0.124
+1,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.2276,0.2705,0.4
+1,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.7601,0.1484,0.000000305
+1,"L3","CGI",-0.1333,0.079,0.0914
+1,"L3","dC",-0.1481,0.1183,0.211
+2,"L1","(Intercept)",-2.6091,0.2816,1.96e-20
+2,"L1","PANSS",0.0169,0.0034,0.000000526
+2,"L2","(Intercept)",-2.1851,0.292,7.29e-14
+2,"L2","PANSS",0.0085,0.0037,0.0213
+2,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.1508,0.2087,0.47
+2,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.7991,0.1332,0.00000000198
+2,"L3","(Intercept)",-1.6824,0.3448,0.00000106
+2,"L3","PANSS",0.015,0.0048,0.00193
+2,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",-0.1424,0.2502,0.569
+2,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.615,0.1565,0.0000854
+2,"L3","CGI",-0.1862,0.0874,0.0331
+2,"L3","dC",0.3292,0.1498,0.0279
+4,"L1","(Intercept)",-3.1623,0.3076,8.65e-25
+4,"L1","PANSS",0.0193,0.0038,0.000000297
+4,"L2","(Intercept)",-2.7143,0.3197,2.06e-17
+4,"L2","PANSS",0.0111,0.0042,0.0085
+4,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.1041,0.28,0.71
+4,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.5696,0.1363,0.0000294
+4,"L3","(Intercept)",-2.2526,0.3741,0.00000000173
+4,"L3","PANSS",0.0174,0.0058,0.00257
+4,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",-0.1824,0.3115,0.558
+4,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.3981,0.1583,0.0119
+4,"L3","CGI",-0.1803,0.1044,0.0841
+4,"L3","dC",0.3243,0.1636,0.0475
+6,"L1","(Intercept)",-3.738,0.3977,5.56e-21
+6,"L1","PANSS",0.0179,0.005,0.000307
+6,"L2","(Intercept)",-3.0487,0.4281,1.07e-12
+6,"L2","PANSS",0.0033,0.0058,0.569
+6,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.3745,0.3591,0.297
+6,"L2","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.7921,0.1617,0.000000969
+6,"L3","(Intercept)",-2.6844,0.4808,0.0000000237
+6,"L3","PANSS",0.0017,0.0085,0.837
+6,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)1",0.0449,0.3721,0.904
+6,"L3","splines::ns(dP, knots = KIN, Boundary.knots = KBD)2",0.5518,0.1902,0.00371
+6,"L3","CGI",-0.0254,0.1454,0.861
+6,"L3","dC",0.5902,0.2146,0.00594

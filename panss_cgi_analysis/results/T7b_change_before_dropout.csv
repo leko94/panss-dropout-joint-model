@@ -1,0 +1,5 @@
+"Set","Group","Intervals","Q10","Q25","Median","Q75","Q90","Q95","Worse_by_10_pct","Better_by_10_pct","Excess_kurtosis"
+"Peuskens","left in the interval",357,-13,-4,3,13,25,35.2,31.4,12.9,2.83
+"Peuskens","stayed",4475,-18,-10,-4,0,6,9,5,26.5,4.59
+"External (Marder active + Remvig)","left in the interval",207,-9,-2,4,13.5,25,33.4,33.3,9.2,1.32
+"External (Marder active + Remvig)","stayed",1569,-21,-11,-4,2,9,15,9.2,29.9,3.09

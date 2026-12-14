@@ -1,0 +1,19 @@
+"Set","Model","Group","n","Observed","Mean_predicted","OE_ratio"
+"External (Marder active + Remvig)","J1","bottom decile (largest improvement)",200,0.31,0.183,1.69
+"External (Marder active + Remvig)","J1","middle 80%",1404,0.26,0.181,1.43
+"External (Marder active + Remvig)","J1","top decile (largest worsening)",172,0.541,0.309,1.75
+"External (Marder active + Remvig)","JS","bottom decile (largest improvement)",200,0.31,0.189,1.64
+"External (Marder active + Remvig)","JS","middle 80%",1404,0.26,0.187,1.39
+"External (Marder active + Remvig)","JS","top decile (largest worsening)",172,0.541,0.397,1.36
+"External (Marder active + Remvig)","L3","bottom decile (largest improvement)",200,0.31,0.24,1.29
+"External (Marder active + Remvig)","L3","middle 80%",1404,0.26,0.173,1.5
+"External (Marder active + Remvig)","L3","top decile (largest worsening)",172,0.541,0.507,1.07
+"Peuskens","J1","bottom decile (largest improvement)",520,0.229,0.185,1.24
+"Peuskens","J1","middle 80%",3857,0.149,0.172,0.87
+"Peuskens","J1","top decile (largest worsening)",455,0.451,0.283,1.59
+"Peuskens","JS","bottom decile (largest improvement)",520,0.229,0.182,1.25
+"Peuskens","JS","middle 80%",3857,0.149,0.169,0.89
+"Peuskens","JS","top decile (largest worsening)",455,0.451,0.339,1.33
+"Peuskens","L3","bottom decile (largest improvement)",520,0.229,0.215,1.07
+"Peuskens","L3","middle 80%",3857,0.149,0.154,0.97
+"Peuskens","L3","top decile (largest worsening)",455,0.451,0.429,1.05

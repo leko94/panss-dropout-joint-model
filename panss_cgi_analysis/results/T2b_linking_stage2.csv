@@ -1,0 +1,8 @@
+"CGI","Label","Visits","PANSS_pooled","PANSS_HUTTUNEN","PANSS_PEUSKENS","PANSS_TATOSSIAN"
+1,"normal",32,"31 (30 to 32)","","31",""
+2,"borderline",480,"41 (40 to 42)","53","41","50"
+3,"mildly ill",1341,"55 (54 to 56)","65","54","64"
+4,"moderately ill",2548,"72 (70 to 73)","81","71","83"
+5,"markedly ill",2018,"89 (88 to 90)","95","88","107"
+6,"severely ill",1359,"108 (106 to 109)","111","106","132"
+7,"extremely ill",149,"136 (132 to 141)","141","131","155"

@@ -1,0 +1,12 @@
+## 04_versions.R - package versions used (and a check that the fitting packages load)
+SCRIPT <- "04_versions"
+source("CONFIG.R"); source(file.path("R", "00_utils.R"))
+pk <- c("haven", "survival", "splines", "nlme", "GLMMadaptive", "JMbayes2", "INLA", "INLAjoint", "shiny")
+v <- data.frame(package = pk, version = vapply(pk, function(x) if (requireNamespace(x, quietly = TRUE))
+  as.character(utils::packageVersion(x)) else "NOT INSTALLED", ""))
+v <- rbind(data.frame(package = "R", version = R.version.string), v)
+print(v, row.names = FALSE); write_table(v, "T1e_versions", caption = "Software versions")
+for (x in c("haven", "survival", "nlme")) must(v$version[v$package == x] != "NOT INSTALLED", paste(x, "installed"))
+report(v$version[v$package == "JMbayes2"] != "NOT INSTALLED", "JMbayes2 installed (needed in stage 3)")
+report(v$version[v$package == "INLAjoint"] != "NOT INSTALLED", "INLAjoint installed (needed in stage 3)")
+save_session(); say("==== ", SCRIPT, " finished")

@@ -1,0 +1,6 @@
+"Candidate","Structure","Converged","AIC","BIC","sigma","Chosen"
+"C1","spline (knots 1, 4); random intercept",TRUE,17054.2,17095.4,0.621,""
+"C2","spline (knots 1, 4); random intercept + linear",TRUE,15653.1,15708.1,0.473,""
+"C3","spline (knots 1, 4); random intercept + 2-term spline (knot 2)",TRUE,15263.4,15339,0.416,"yes"
+"C4","quadratic; random intercept + linear",TRUE,15669.9,15718.1,0.474,""
+"C5","linear; random intercept + linear",TRUE,15921.8,15963.1,0.489,""

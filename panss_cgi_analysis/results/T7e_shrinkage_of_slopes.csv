@@ -1,0 +1,5 @@
+"Set","Model","Regression_on_observed","Top_decile_observed_per_week","Top_decile_model_slope","Ratio_top_decile"
+"Peuskens","J1",0.308,13.13,1.44,0.11
+"Peuskens","J3",0.348,13.13,2.09,0.16
+"External (Marder active + Remvig)","J1",0.32,15.64,1.92,0.12
+"External (Marder active + Remvig)","J3",0.375,15.64,2.67,0.17

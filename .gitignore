@@ -18,3 +18,4 @@ examples/
 # aggregate parameter estimates (no patient data) are published
 !results/*.csv
 !split_reanalysis/results/*.csv
+!panss_cgi_analysis/results/*.csv

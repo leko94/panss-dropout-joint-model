@@ -1,0 +1,4 @@
+"Trial","Patients","PANSS_responders_pct","CGI_improved_pct","Both_pct","Neither_pct","PANSS_only_pct","CGI_only_pct","Kappa"
+"MARDER",509,"41.3","41.3","31.0","48.5","10.2","10.2","0.578 (0.503 to 0.651)"
+"REMVIG",101,"68.3","52.5","49.5","28.7","18.8","3.0","0.556 (0.396 to 0.696)"
+"Pooled",610,"45.7","43.1","34.1","45.2","11.6","9.0","0.582 (0.518 to 0.641)"

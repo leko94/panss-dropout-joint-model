@@ -1,0 +1,5 @@
+"Set","Markers","Intervals","Dropouts","AIC_M","AIC_A","HR_change_M","Symptom_term_change_A","Share_symptom_driven","Share_of_hazard","Boot_ok"
+"Peuskens","PANSS",6194,379,2547,2588.7,"1.58","1.96","0.58 (0.47 to 0.68)","0.61 (0.51 to 0.73)",500
+"Peuskens","PANSS + CGI",6194,379,2524.2,2551.1,"1.36","1.45","0.57 (0.47 to 0.67)","0.64 (0.52 to 0.76)",500
+"External (Marder active + Remvig)","PANSS",2315,225,1276.8,1311.5,"1.40","1.68","0.61 (0.48 to 0.72)","0.64 (0.51 to 0.75)",500
+"External (Marder active + Remvig)","PANSS + CGI",2315,225,1266.5,1303.4,"1.20","1.26","0.66 (0.51 to 0.77)","0.67 (0.54 to 0.78)",500

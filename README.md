@@ -8,6 +8,13 @@ Ngcobo, Janet van Niekerk and Tarylee Reddy.
 (SAMRC) under a data-access agreement and cannot be shared. Requests for access should be directed to
 the SAMRC. The fitted model object used by the application contains trial data and is not included.
 
+## Version 3.0.0: PANSS and CGI-S, agreement and why a robust association is not a good predictor
+
+The folder `panss_cgi_analysis/` holds the code for the analysis of the PANSS and the Clinical Global
+Impression of Severity in five trials: agreement between the two scales, joint and landmark models
+developed on all Peuskens patients and validated in two other trials, and post hoc analyses and a
+simulation of why a robust association gives weak prediction. See `panss_cgi_analysis/README.md`.
+
 ## Version 2.0.0: split-sample re-analysis
 
 The folder `split_reanalysis/` holds the code for the re-analysis of the Peuskens trial alone, with

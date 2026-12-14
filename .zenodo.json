@@ -1,7 +1,7 @@
 {
   "title": "Code for: Dynamic prediction of dropout from non-linear PANSS trajectories in schizophrenia trials",
   "upload_type": "software",
-  "description": "R and Python code for a joint model of the non-linear PANSS trajectory and dropout in schizophrenia trials: exact interval-censored maximum likelihood, JM, JMbayes2 and INLAjoint fits, dynamic prediction, external validation, placebo analysis and a Shiny dynamic-prediction application. No trial data are included. Version 2.0.0 adds a split-sample re-analysis of the Peuskens trial: development and validation halves, the four fits on the development half, a single pre-specified validation on the held-out half, example patients and a rebuilt application. No trial data are included.",
+  "description": "R and Python code for joint models of the PANSS (and CGI-Severity) trajectory and dropout in schizophrenia trials: exact interval-censored maximum likelihood, JM, JMbayes2 and INLAjoint fits, dynamic prediction, external validation and Shiny applications. Version 2.0.0 added a split-sample re-analysis of the Peuskens trial. Version 3.0.0 adds panss_cgi_analysis/: agreement between the PANSS and the CGI-S in five trials, single- and two-marker joint models and landmark models developed on all Peuskens patients and validated in two other trials, a check of JMbayes2's prediction function, and post hoc analyses and a simulation of why a robust association between the symptom course and dropout gives weak individual prediction. No trial data are included.",
   "creators": [
     {
       "name": "Ngcobo, Nkululeko",
@@ -24,6 +24,9 @@
     "PANSS",
     "schizophrenia",
     "Shiny",
-    "split-sample validation"
+    "split-sample validation",
+    "CGI-S",
+    "association versus prediction",
+    "external validation"
   ]
 }

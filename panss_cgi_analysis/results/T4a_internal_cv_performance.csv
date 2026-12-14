@@ -1,0 +1,56 @@
+"Set","Model","Label","Landmark","n","events","AUC","AUC_low","AUC_high","CITL","slope","Brier","IPA","IPA_low","IPA_high"
+"cross-validated","L1","Landmark: last PANSS",0,1362,379,0.459,0.426,0.493,-0.002,-3.361,0.2013,-0.002,-0.007,-0.001
+"cross-validated","L1","Landmark: last PANSS",1,1340,357,0.548,0.513,0.583,-0.001,0.89,0.194,0.007,-0.004,0.017
+"cross-validated","L1","Landmark: last PANSS",2,1259,276,0.584,0.544,0.622,0.001,0.982,0.1674,0.022,0.005,0.04
+"cross-validated","L1","Landmark: last PANSS",4,1163,180,0.605,0.557,0.65,0,0.991,0.1274,0.026,0.004,0.046
+"cross-validated","L1","Landmark: last PANSS",6,1070,87,0.585,0.515,0.651,0.002,0.938,0.0736,0.015,-0.004,0.032
+"cross-validated","L2","Landmark: PANSS + recent change",0,1362,379,0.459,0.426,0.493,-0.002,-3.361,0.2013,-0.002,-0.007,-0.001
+"cross-validated","L2","Landmark: PANSS + recent change",1,1340,357,0.579,0.543,0.614,0.001,0.955,0.1871,0.043,0.017,0.067
+"cross-validated","L2","Landmark: PANSS + recent change",2,1259,276,0.609,0.568,0.649,-0.007,0.918,0.1588,0.072,0.036,0.107
+"cross-validated","L2","Landmark: PANSS + recent change",4,1163,180,0.617,0.567,0.665,0,0.892,0.1242,0.05,0.01,0.088
+"cross-validated","L2","Landmark: PANSS + recent change",6,1070,87,0.641,0.565,0.711,-0.004,0.921,0.0698,0.065,0.004,0.125
+"cross-validated","L3","Landmark: PANSS + change + CGI",0,1362,379,0.474,0.44,0.508,-0.002,-1.083,0.2016,-0.004,-0.009,-0.001
+"cross-validated","L3","Landmark: PANSS + change + CGI",1,1340,357,0.587,0.551,0.623,0.001,0.887,0.1872,0.042,0.016,0.068
+"cross-validated","L3","Landmark: PANSS + change + CGI",2,1259,276,0.61,0.569,0.651,-0.006,0.874,0.1584,0.075,0.039,0.11
+"cross-validated","L3","Landmark: PANSS + change + CGI",4,1163,180,0.626,0.576,0.674,0.003,0.868,0.1239,0.053,0.011,0.09
+"cross-validated","L3","Landmark: PANSS + change + CGI",6,1070,87,0.675,0.6,0.742,0.01,0.894,0.0692,0.074,0.01,0.135
+"cross-validated","J1","Joint: PANSS value + slope",0,1362,379,0.5,0.466,0.533,0.022,-0.046,0.2023,-0.007,-0.017,0.001
+"cross-validated","J1","Joint: PANSS value + slope",1,1340,357,0.561,0.525,0.596,0.026,0.716,0.192,0.018,-0.004,0.037
+"cross-validated","J1","Joint: PANSS value + slope",2,1259,276,0.598,0.557,0.638,-0.027,1.112,0.1648,0.037,0.016,0.058
+"cross-validated","J1","Joint: PANSS value + slope",4,1163,180,0.615,0.566,0.661,0.056,1.063,0.1259,0.037,0.013,0.06
+"cross-validated","J1","Joint: PANSS value + slope",6,1070,87,0.589,0.519,0.656,0.037,0.91,0.0731,0.021,-0.002,0.043
+"cross-validated","J2","Joint: PANSS value + recent slope",0,1362,379,0.496,0.462,0.53,0.016,-0.183,0.2016,-0.004,-0.011,0.001
+"cross-validated","J2","Joint: PANSS value + recent slope",1,1340,357,0.563,0.527,0.598,0.021,0.782,0.1904,0.026,0.002,0.048
+"cross-validated","J2","Joint: PANSS value + recent slope",2,1259,276,0.605,0.564,0.646,-0.028,1.253,0.1632,0.046,0.025,0.068
+"cross-validated","J2","Joint: PANSS value + recent slope",4,1163,180,0.621,0.571,0.667,0.039,1.284,0.1252,0.043,0.02,0.066
+"cross-validated","J2","Joint: PANSS value + recent slope",6,1070,87,0.589,0.517,0.658,0.04,1.171,0.073,0.023,0.003,0.041
+"cross-validated","J3","Joint: PANSS + CGI, value + slope",0,1362,379,0.497,0.463,0.531,0.014,0.064,0.2024,-0.008,-0.019,0.001
+"cross-validated","J3","Joint: PANSS + CGI, value + slope",1,1340,357,0.557,0.521,0.593,0.004,0.603,0.1921,0.017,-0.01,0.044
+"cross-validated","J3","Joint: PANSS + CGI, value + slope",2,1259,276,0.593,0.551,0.633,-0.017,1.023,0.1642,0.041,0.018,0.063
+"cross-validated","J3","Joint: PANSS + CGI, value + slope",4,1163,180,0.624,0.576,0.669,0.02,0.806,0.1245,0.048,0.011,0.084
+"cross-validated","J3","Joint: PANSS + CGI, value + slope",6,1070,87,0.638,0.562,0.708,0.001,0.673,0.0703,0.059,0.001,0.115
+"cross-validated","J4","Joint: PANSS + CGI, value",0,1362,379,0.501,0.467,0.534,-0.025,0.015,0.2058,-0.025,-0.043,-0.008
+"cross-validated","J4","Joint: PANSS + CGI, value",1,1340,357,0.55,0.514,0.584,-0.018,0.386,0.1973,-0.009,-0.038,0.017
+"cross-validated","J4","Joint: PANSS + CGI, value",2,1259,276,0.576,0.536,0.614,-0.05,0.616,0.1687,0.014,-0.013,0.041
+"cross-validated","J4","Joint: PANSS + CGI, value",4,1163,180,0.606,0.559,0.651,0.027,0.787,0.1273,0.027,-0.001,0.052
+"cross-validated","J4","Joint: PANSS + CGI, value",6,1070,87,0.583,0.516,0.646,0.006,0.652,0.0739,0.011,-0.016,0.037
+"cross-validated","JS","Joint: selected two-marker",0,1362,379,0.497,0.463,0.531,0.014,0.064,0.2024,-0.008,-0.019,0.001
+"cross-validated","JS","Joint: selected two-marker",1,1340,357,0.557,0.521,0.593,0.004,0.603,0.1921,0.017,-0.01,0.044
+"cross-validated","JS","Joint: selected two-marker",2,1259,276,0.593,0.551,0.633,-0.017,1.023,0.1642,0.041,0.018,0.063
+"cross-validated","JS","Joint: selected two-marker",4,1163,180,0.624,0.576,0.669,0.02,0.806,0.1245,0.048,0.011,0.084
+"cross-validated","JS","Joint: selected two-marker",6,1070,87,0.638,0.562,0.708,0.001,0.673,0.0703,0.059,0.001,0.115
+"cross-validated","I1","INLAjoint: PANSS",0,1362,379,0.5,0.466,0.533,0.016,-0.051,0.2022,-0.007,-0.017,0.001
+"cross-validated","I1","INLAjoint: PANSS",1,1340,357,0.562,0.526,0.597,0.008,0.693,0.1919,0.018,-0.005,0.039
+"cross-validated","I1","INLAjoint: PANSS",2,1259,276,0.599,0.558,0.639,-0.011,1.091,0.1646,0.038,0.017,0.06
+"cross-validated","I1","INLAjoint: PANSS",4,1163,180,0.616,0.568,0.662,-0.014,1.024,0.1255,0.041,0.013,0.066
+"cross-validated","I1","INLAjoint: PANSS",6,1070,87,0.589,0.518,0.657,0.012,0.886,0.073,0.023,-0.003,0.046
+"cross-validated","I3","INLAjoint: PANSS + CGI",0,1362,379,0.496,0.462,0.531,-0.064,0.039,0.2027,-0.009,-0.022,0
+"cross-validated","I3","INLAjoint: PANSS + CGI",1,1340,357,0.558,0.522,0.594,-0.073,0.593,0.1926,0.015,-0.014,0.042
+"cross-validated","I3","INLAjoint: PANSS + CGI",2,1259,276,0.595,0.553,0.635,-0.074,1.039,0.1642,0.041,0.017,0.065
+"cross-validated","I3","INLAjoint: PANSS + CGI",4,1163,180,0.626,0.578,0.672,-0.091,0.787,0.1245,0.048,0.007,0.086
+"cross-validated","I3","INLAjoint: PANSS + CGI",6,1070,87,0.636,0.561,0.706,-0.082,0.648,0.0705,0.056,-0.005,0.113
+"cross-validated","E","Ensemble (JS + L3)",0,1362,379,0.49,0.456,0.524,0.006,-0.102,0.2017,-0.004,-0.012,0.001
+"cross-validated","E","Ensemble (JS + L3)",1,1340,357,0.573,0.537,0.608,0.003,0.894,0.1882,0.037,0.013,0.06
+"cross-validated","E","Ensemble (JS + L3)",2,1259,276,0.609,0.567,0.65,-0.012,1.17,0.1593,0.069,0.04,0.095
+"cross-validated","E","Ensemble (JS + L3)",4,1163,180,0.633,0.583,0.679,0.012,0.914,0.1236,0.055,0.017,0.091
+"cross-validated","E","Ensemble (JS + L3)",6,1070,87,0.672,0.598,0.738,0.005,0.922,0.0687,0.08,0.02,0.137

@@ -1,0 +1,7 @@
+"Set","Kept","Intervals","Dropouts","HR_level_per10","HR_change_per10","AUC_weeks1to6"
+"Peuskens","all intervals",6194,379,1.118,1.583,0.708
+"Peuskens","largest 5% of deteriorations removed",5979,292,1.107,1.506,0.636
+"Peuskens","largest 10% of deteriorations removed",5742,256,1.09,1.325,0.604
+"External (Marder active + Remvig)","all intervals",2315,225,1.263,1.398,0.764
+"External (Marder active + Remvig)","largest 5% of deteriorations removed",2234,191,1.282,1.516,0.742
+"External (Marder active + Remvig)","largest 10% of deteriorations removed",2149,171,1.277,1.696,0.737
